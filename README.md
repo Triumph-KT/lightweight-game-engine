@@ -27,10 +27,13 @@ A large, working engine and one shipped browser game; not a competitor to mature
 - **One C interface for every language.** About 300 functions, all reachable by name through one call that takes JSON;
   every language binding is generated from the header, and a test fails if the checked-in bindings differ.
 - **Several people, several languages, one game.** Separate programs join a running game over a loopback socket.
-- **No C or C++ in the build.** Every dependency is Rust.
+- **No C++ of its own.** Some dependencies (zstd, tree-sitter, TLS cryptography, ALSA) compile or link C.
 
 ## Stack
 Rust · wgpu-hal · Rapier · egui · Rune scripting · C ABI · WebAssembly and WebGL · WebSocket servers
+
+Built on open-source libraries including forte (jobs), shipyard (entities), fyrox-animation, Rapier (physics), polyanya
+(navigation), rusty_enet, str0m and iroh (networking), oddio, cpal and fundsp (audio), manifold-rust, Rune and egui.
 
 ## Documents
 [Architecture](docs/ARCHITECTURE.md) · [Decisions](docs/DECISIONS.md) · [Challenges](docs/CHALLENGES.md) ·
